@@ -70,8 +70,10 @@ encore assez d'articles pour un pilier propre.
 | Claude Microsoft 365 Copilot | `/blog/2026-04-29-article-claude-copilot-m365/` | publié | Gouvernance Copilot | n/d | n/d |
 | téléverser agents Copilot | `/blog/2026-10-19-copilot-televersement-agents-avances/` | publié | Gouvernance Copilot | n/d | n/d |
 | Phishing Triage Agent Defender | `/blog/2026-04-29-article-phishing-triage-agent/` | publié | Agents de sécurité | n/d | n/d |
-| Security Copilot Microsoft 365 E5 | à créer (article) | à créer | Agents de sécurité | n/d | n/d |
-| Microsoft Perception | à venir (article) | planifié | Agents de sécurité | n/d | n/d |
+| Security Copilot Microsoft 365 E5 et E7 | à créer (guide defender) | à créer | Agents de sécurité | n/d | n/d |
+| Microsoft Perception | `src/content/draft/2026-11-23-microsoft-perception-agents-securite.md` | brouillon | Agents de sécurité | n/d | n/d |
+| Sentinel portail Defender (migration) | à créer (guide defender) | à créer | Agents de sécurité / SOC | n/d | n/d |
+| Microsoft Agent 365 | à créer (dossier ia, futur hub IA) | à créer | Gouvernance des agents | n/d | n/d |
 
 ## Microsoft 365 (transverse)
 
@@ -79,6 +81,8 @@ encore assez d'articles pour un pilier propre.
 |---|---|---|---|---|---|
 | faille Outlook NTLM | `/blog/2026-11-16-outlook-faille-ntlm-microsoft-365-apps/` | publié | Sécurité des apps | n/d | n/d |
 | panne Microsoft 365 12 novembre | `/blog/2026-11-17-panne-microsoft-365-12-novembre/` | publié | Résilience du service | n/d | n/d |
+| désactiver NTLM | à créer (guide autre) | à créer | Sécurité Windows | n/d | n/d |
+| santé des services Microsoft 365 | option, à décider après mesure Search Console (guide autre) | à créer | Résilience du service | n/d | n/d |
 
 ## Cannibalisations connues
 
@@ -86,3 +90,5 @@ encore assez d'articles pour un pilier propre.
 |---|---|---|
 | Purview DSPM | dossier DSPM et brève DSPM unifié | le dossier est la page cible, la brève doit pointer vers lui (à valider par Daniel) |
 | inscription ADE Intune | `old-ios-entreprise` et `old-enrollabm` | réduire la partie ADE d'`old-ios-entreprise` à un résumé avec lien (à valider) |
+| Purview DSPM (bis) | dossier DSPM publié et brouillon `src/content/draft/dossier-2026-04-26-purview-new-dspm.md` (même titre) | ne jamais publier le brouillon, l'archiver hors de `draft/` (décision de Daniel, audit du 2026-12-01) |
+| Microsoft Agent 365 | dossier Entra Agent ID (deux H3) et futur dossier Agent 365 | à la création du dossier, réduire les H3 d'Entra Agent ID à un résumé avec lien |
