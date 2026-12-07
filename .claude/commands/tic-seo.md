@@ -103,12 +103,24 @@ sans agent du plugin, sauf `seo-google` si Search Console est configurée.
    synthèse en cinq lignes, puis les corrections proposées numérotées, chacune
    avec son scope (`frontmatter`, `linking`, `freshness`...), le fichier, le
    diff court et la mention « technique » ou « fond, à valider ». Termine par :
-   « Pour appliquer : `/tic-seo appliquer <n° d'issue> 1,3,4` ». Sans
-   connecteur GitHub, le rapport suffit et le compte rendu le dit.
-6. Commit du seul rapport `editorial/seo/YYYY-MM-DD-hebdo/` et des fichiers de
-   suivi (`suivi.md`, `mots-cles.md`), message
+   « Pour appliquer : `/tic-seo appliquer <n° d'issue> 1,3,4` ».
+   - Écris toujours ce texte dans `ISSUE.md`, à côté du rapport : il est
+     commité avec lui et sert de secours.
+   - **En routine planifiée, n'utilise jamais `issue_write` du connecteur
+     GitHub** : il affiche un formulaire à valider à la main et bloque la tâche
+     (passage du 2026-12-01, resté « running » six jours). Crée l'issue avec
+     `gh issue create --repo DanyZack/tuneincloud --title "<titre>"
+     --body-file <dossier>/ISSUE.md --label seo` (relance sans `--label` si le
+     label n'existe pas). Si `gh` est absent ou non authentifié
+     (`gh auth status` en échec), ne crée pas d'issue : le compte rendu donne
+     le chemin d'`ISSUE.md` et la commande à lancer.
+   - En session interactive (Daniel présent), le connecteur reste utilisable.
+6. Commit du seul rapport `editorial/seo/YYYY-MM-DD-hebdo/` (avec `ISSUE.md`) et
+   des fichiers de suivi (`suivi.md`, `mots-cles.md`), message
    `seo: suivi — semaine du YYYY-MM-DD`. C'est le seul commit autorisé à une
-   routine : il ne touche ni au site ni aux articles.
+   routine : il ne touche ni au site ni aux articles. Fais le commit et le push
+   **avant** de créer l'issue, pour qu'un blocage sur l'issue ne fasse jamais
+   perdre le rapport.
 
 ### `mensuel` (premier mardi du mois, à la place de `hebdo`)
 
@@ -128,7 +140,7 @@ commit (rapport et carte uniquement).
 
 ### `appliquer <issue> <numéros>`
 
-Lis l'issue (connecteur GitHub, `issue_read`), garde les corrections dont le
+Lis l'issue (connecteur GitHub, `issue_read`, ou `gh issue view`), garde les corrections dont le
 numéro est cité, et applique la section 4 : un commit par scope, build, push,
 contrôle en ligne, `drift_baseline.py` sur les URLs modifiées, IndexNow sur
 ces URLs (voir `.claude/agents/tic-publieur.md`, section 5 bis). Une correction
