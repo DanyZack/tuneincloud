@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960" width="1600" height="960">
+<defs><style>
+.bg{fill:#ede6d6}
+.section{font:600 22px 'Segoe UI',Arial,sans-serif;letter-spacing:4px;fill:#b8972a;text-anchor:middle}
+.rule{stroke:#b8972a;stroke-width:2}
+.block-navy{fill:#1a2b5e}.block-gold{fill:#b8972a}.block-bordeaux{fill:#8b1a2b}.block-royal{fill:#2748c4}.block-green{fill:#1a5c3a}
+.sub{fill:#f6f1e6;stroke:#1a2b5e;stroke-width:2}
+.subd{fill:none;stroke:#1a2b5e;stroke-width:2;stroke-dasharray:8 6}
+.lab{font:600 18px 'Segoe UI',Arial,sans-serif;letter-spacing:3px;fill:#ffffff;fill-opacity:.8;text-anchor:middle}
+.title-w{font:700 34px Georgia,'Times New Roman',serif;fill:#fff;text-anchor:middle}
+.prod-w{font:italic 400 22px 'Segoe UI',Arial,sans-serif;fill:#fff;text-anchor:middle}
+.bt{font:700 21px Georgia,'Times New Roman',serif;fill:#1a2b5e;text-anchor:middle}
+.bs{font:italic 400 20px 'Segoe UI',Arial,sans-serif;fill:#1a2b5e;text-anchor:middle}
+.pill{font:700 17px 'Segoe UI',Arial,sans-serif;letter-spacing:1.5px;fill:#fff;text-anchor:middle}
+.legend{font:400 20px 'Segoe UI',Arial,sans-serif;fill:#1a2b5e}
+.legendb{font:700 20px 'Segoe UI',Arial,sans-serif;fill:#1a2b5e}
+.arrow-head{fill:#1a2b5e}
+</style></defs>
+<rect class="bg" x="0" y="0" width="1600" height="960"/>
+<line class="rule" x1="40" y1="52" x2="440" y2="52"/>
+<text class="section" x="800" y="60">LA CHAÎNE DE CONTRÔLE DES AGENTS IA LOCAUX</text>
+<line class="rule" x1="1160" y1="52" x2="1560" y2="52"/>
+<rect class="block-navy" x="40" y="90" width="260" height="180" rx="4"/>
+<text class="lab" x="170" y="128">ÉTAPE 1</text>
+<text class="title-w" x="170" y="190">Découvrir</text>
+<line x1="70" y1="226" x2="270" y2="226" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+<text class="prod-w" x="170" y="255">Defender, Agent 365</text>
+<path class="arrow-head" d="M306,173 H328 V162 L350,180 L328,198 V187 H306 Z"/>
+<rect class="sub" x="40" y="300" width="260" height="160" rx="4"/>
+<text class="bt" x="170" y="336">Découverte des</text>
+<text class="bt" x="170" y="364">agents locaux</text>
+<text class="bs" x="170" y="392">Defender</text>
+<rect x="122" y="410" width="96" height="36" rx="18" fill="#1a5c3a"/><text class="pill" x="170" y="434">GA ¹</text>
+<rect class="sub" x="40" y="480" width="260" height="160" rx="4"/>
+<text class="bt" x="170" y="516">Niveau de risque</text>
+<text class="bt" x="170" y="544">dans l'inventaire</text>
+<text class="bs" x="170" y="572">Defender</text>
+<rect x="105" y="590" width="130" height="36" rx="18" fill="#b8972a"/><text class="pill" x="170" y="614">PREVIEW</text>
+<rect class="sub" x="40" y="660" width="260" height="160" rx="4"/>
+<text class="bt" x="170" y="696">Registre et</text>
+<text class="bt" x="170" y="724">gouvernance</text>
+<text class="bs" x="170" y="752">Agent 365</text>
+<rect x="105" y="770" width="130" height="36" rx="18" fill="#b8972a"/><text class="pill" x="170" y="794">PREVIEW</text>
+<rect class="block-royal" x="355" y="90" width="260" height="180" rx="4"/>
+<text class="lab" x="485" y="128">ÉTAPE 2</text>
+<text class="title-w" x="485" y="190">Identifier</text>
+<line x1="385" y1="226" x2="585" y2="226" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+<text class="prod-w" x="485" y="255">Entra Agent ID</text>
+<path class="arrow-head" d="M621,173 H643 V162 L665,180 L643,198 V187 H621 Z"/>
+<rect class="sub" x="355" y="300" width="260" height="160" rx="4"/>
+<text class="bt" x="485" y="336">Entra Agent ID</text>
+<text class="bt" x="485" y="364">automatique</text>
+<text class="bs" x="485" y="392">Entra</text>
+<rect x="420" y="410" width="130" height="36" rx="18" fill="#b8972a"/><text class="pill" x="485" y="434">PREVIEW</text>
+<rect class="subd" x="355" y="480" width="260" height="160" rx="4"/>
+<text class="bt" x="485" y="516">Une identité</text>
+<text class="bt" x="485" y="543">par agent local</text>
+<text class="bs" x="485" y="578">Premiers servis :</text>
+<text class="bs" x="485" y="605">Copilot CLI</text>
+<text class="bs" x="485" y="632">et Claude Code</text>
+<rect class="block-gold" x="670" y="90" width="260" height="180" rx="4"/>
+<text class="lab" x="800" y="128">ÉTAPE 3</text>
+<text class="title-w" x="800" y="190">Confiner</text>
+<line x1="700" y1="226" x2="900" y2="226" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+<text class="prod-w" x="800" y="255">MXC et Intune</text>
+<path class="arrow-head" d="M936,173 H958 V162 L980,180 L958,198 V187 H936 Z"/>
+<rect class="sub" x="670" y="300" width="260" height="160" rx="4"/>
+<text class="bt" x="800" y="336">Microsoft Execution</text>
+<text class="bt" x="800" y="364">Containers (MXC)</text>
+<text class="bs" x="800" y="392">Windows 11</text>
+<rect x="695" y="410" width="210" height="36" rx="18" fill="#1a5c3a"/><text class="pill" x="800" y="434">GA (WINDOWS 11)</text>
+<rect class="sub" x="670" y="480" width="260" height="160" rx="4"/>
+<text class="bt" x="800" y="516">Agent containment</text>
+<text class="bt" x="800" y="544">Intune</text>
+<text class="bs" x="800" y="572">Endpoint security</text>
+<rect x="735" y="590" width="130" height="36" rx="18" fill="#b8972a"/><text class="pill" x="800" y="614">PREVIEW</text>
+<rect class="sub" x="670" y="660" width="260" height="160" rx="4"/>
+<text class="bt" x="800" y="698">Droits par chemin</text>
+<text class="bs" x="800" y="726">ex. Deny sur OneDrive</text>
+<rect x="684" y="756" width="72" height="40" rx="20" fill="#1a5c3a"/><text class="pill" x="720" y="782">READ</text>
+<rect x="764" y="756" width="72" height="40" rx="20" fill="#2748c4"/><text class="pill" x="800" y="782">WRITE</text>
+<rect x="844" y="756" width="72" height="40" rx="20" fill="#8b1a2b"/><text class="pill" x="880" y="782">DENY</text>
+<rect class="block-bordeaux" x="985" y="90" width="260" height="180" rx="4"/>
+<text class="lab" x="1115" y="128">ÉTAPE 4</text>
+<text class="title-w" x="1115" y="190">Restreindre</text>
+<line x1="1015" y1="226" x2="1215" y2="226" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+<text class="prod-w" x="1115" y="255">Entra, selon le risque</text>
+<path class="arrow-head" d="M1251,173 H1273 V162 L1295,180 L1273,198 V187 H1251 Z"/>
+<rect class="sub" x="985" y="300" width="260" height="160" rx="4"/>
+<text class="bt" x="1115" y="336">Accès conditionnel</text>
+<text class="bt" x="1115" y="364">selon le risque</text>
+<text class="bs" x="1115" y="392">Entra</text>
+<rect x="1050" y="410" width="130" height="36" rx="18" fill="#b8972a"/><text class="pill" x="1115" y="434">PREVIEW</text>
+<rect class="sub" x="985" y="480" width="260" height="160" rx="4"/>
+<text class="bt" x="1115" y="516">DLP Purview</text>
+<text class="bt" x="1115" y="544">agents locaux</text>
+<text class="bs" x="1115" y="572">Purview</text>
+<rect x="1002" y="590" width="226" height="36" rx="18" fill="#b8972a"/><text class="pill" x="1115" y="614">PREVIEW ANNONCÉE</text>
+<rect class="subd" x="985" y="660" width="260" height="160" rx="4"/>
+<circle cx="1015" cy="697" r="9" fill="#1a5c3a"/><text class="bt" x="1035" y="704" style="text-anchor:start;font-size:21px">Low</text><text class="bs" x="1227" y="704" style="text-anchor:end">écriture</text>
+<circle cx="1015" cy="739" r="9" fill="#b8972a"/><text class="bt" x="1035" y="746" style="text-anchor:start;font-size:21px">Medium</text><text class="bs" x="1227" y="746" style="text-anchor:end">lecture</text>
+<circle cx="1015" cy="781" r="9" fill="#8b1a2b"/><text class="bt" x="1035" y="788" style="text-anchor:start;font-size:21px">High</text><text class="bs" x="1227" y="788" style="text-anchor:end">tout bloqué</text>
+<rect class="block-green" x="1300" y="90" width="260" height="180" rx="4"/>
+<text class="lab" x="1430" y="128">ÉTAPE 5</text>
+<text class="title-w" x="1430" y="174">Protéger</text>
+<text class="title-w" x="1430" y="210">et enquêter</text>
+<line x1="1330" y1="226" x2="1530" y2="226" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+<text class="prod-w" x="1430" y="255">Defender</text>
+<rect class="sub" x="1300" y="300" width="260" height="160" rx="4"/>
+<text class="bt" x="1430" y="336">Protection runtime</text>
+<text class="bt" x="1430" y="364">Defender</text>
+<text class="bs" x="1430" y="392">Audit ou Block</text>
+<rect x="1317" y="410" width="226" height="36" rx="18" fill="#8b1a2b"/><text class="pill" x="1430" y="434">CONTRADICTOIRE ⁴</text>
+<rect class="sub" x="1300" y="480" width="260" height="160" rx="4"/>
+<text class="bt" x="1430" y="516">Incidents Defender</text>
+<text class="bt" x="1430" y="544">et graphe d'attaque</text>
+<text class="bs" x="1430" y="572">portail Defender</text>
+<line class="rule" x1="40" y1="836" x2="1560" y2="836"/>
+<rect x="40" y="850" width="60" height="28" rx="14" fill="#1a5c3a"/><text class="pill" x="70" y="870">GA</text><text class="legend" x="112" y="870">disponible</text>
+<rect x="250" y="850" width="110" height="28" rx="14" fill="#b8972a"/><text class="pill" x="305" y="870">PREVIEW</text><text class="legend" x="372" y="870">en Preview</text>
+<rect x="520" y="850" width="190" height="28" rx="14" fill="#8b1a2b"/><text class="pill" x="615" y="870">CONTRADICTOIRE</text><text class="legend" x="722" y="870">statut différent selon la source Microsoft</text>
+<text class="legend" x="40" y="916">¹ Extensions VS Code sur macOS et agents sous WSL encore en Preview.</text>
+<text class="legend" x="850" y="916">⁴ GA sur Windows selon Ignite, Preview selon Learn.</text>
+</svg>

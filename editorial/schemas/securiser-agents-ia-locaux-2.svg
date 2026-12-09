@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1060" width="1600" height="1060">
+<defs><style>
+.bg{fill:#ede6d6}
+.section{font:600 22px 'Segoe UI',Arial,sans-serif;letter-spacing:4px;fill:#b8972a;text-anchor:middle}
+.rule{stroke:#b8972a;stroke-width:2}
+.sub{fill:#f6f1e6;stroke:#1a2b5e;stroke-width:2}
+.title-n{font:700 28px Georgia,'Times New Roman',serif;fill:#1a2b5e;text-anchor:middle}
+.body-n{font:italic 400 21px 'Segoe UI',Arial,sans-serif;fill:#1a2b5e;text-anchor:middle}
+.title-w{font:700 40px Georgia,'Times New Roman',serif;fill:#fff;text-anchor:middle;letter-spacing:2px}
+.body-w{font:400 24px 'Segoe UI',Arial,sans-serif;fill:#fff;text-anchor:middle}
+.bar-w{font:600 22px 'Segoe UI',Arial,sans-serif;fill:#fff;text-anchor:middle;letter-spacing:1px}
+.arr-w{font:700 22px 'Segoe UI',Arial,sans-serif;fill:#fff;letter-spacing:4px;text-anchor:middle}
+.lab{font:700 18px 'Segoe UI',Arial,sans-serif;letter-spacing:3px;fill:#b8972a}
+.txt{font:400 22px 'Segoe UI',Arial,sans-serif;fill:#1a2b5e}
+.txtb{font:700 22px Georgia,'Times New Roman',serif;fill:#1a2b5e}
+.pill{font:700 16px 'Segoe UI',Arial,sans-serif;letter-spacing:1.5px;fill:#fff;text-anchor:middle}
+.legend{font:400 20px 'Segoe UI',Arial,sans-serif;fill:#1a2b5e}
+</style></defs>
+<rect class="bg" x="0" y="0" width="1600" height="1060"/>
+<line class="rule" x1="80" y1="52" x2="430" y2="52"/>
+<text class="section" x="800" y="60">LES TROIS DIMENSIONS DU RISQUE</text>
+<line class="rule" x1="1170" y1="52" x2="1520" y2="52"/>
+<rect class="sub" x="80" y="90" width="460" height="110" rx="4"/><text class="title-n" x="310" y="137">Risque runtime</text><text class="body-n" x="310" y="175">l'agent est-il déjà compromis ?</text>
+<rect class="sub" x="570" y="90" width="460" height="110" rx="4"/><text class="title-n" x="800" y="137">Exposition</text><text class="body-n" x="800" y="175">configuration, permissions excessives</text>
+<rect class="sub" x="1060" y="90" width="460" height="110" rx="4"/><text class="title-n" x="1290" y="137">Rayon d'impact</text><text class="body-n" x="1290" y="175">dégâts possibles en cas d'abus</text>
+<rect x="80" y="225" width="1440" height="56" rx="4" fill="#1a2b5e"/><text class="bar-w" x="800" y="261">Niveau de risque dynamique, évalué par l'accès conditionnel Entra au moment de l'action</text>
+<line class="rule" x1="80" y1="332" x2="390" y2="332"/>
+<text class="section" x="800" y="340">DÉMO : CLAUDE DESKTOP ET SNOWFLAKE</text>
+<line class="rule" x1="1210" y1="332" x2="1520" y2="332"/>
+<path fill="#1a2b5e" d="M80,378 H1460 V358 L1520,400 L1460,442 V422 H80 Z"/><text class="arr-w" x="770" y="408">MONTÉE DU RISQUE</text>
+<rect x="80" y="470" width="460" height="130" rx="4" fill="#1a5c3a"/><text class="title-w" x="310" y="530">LOW</text><line x1="120" y1="550" x2="500" y2="550" stroke="#fff" stroke-opacity=".35" stroke-width="2"/><text class="body-w" x="310" y="583">Lecture et écriture</text>
+<rect class="sub" x="80" y="600" width="460" height="390" rx="4"/>
+<rect x="80" y="600" width="8" height="390" fill="#1a5c3a"/>
+<text class="lab" x="112" y="642">DÉCLENCHEUR</text>
+<text class="txt" x="112" y="680" font-style="italic">Niveau de départ</text>
+<line x1="112" y1="750" x2="508" y2="750" stroke="#b8972a" stroke-width="2"/>
+<text class="lab" x="112" y="790">RÉSULTAT</text>
+<rect x="112" y="810" width="108" height="30" rx="15" fill="#1a5c3a"/><text class="pill" x="166" y="831">AUTORISÉ</text>
+<text class="txtb" x="236" y="832">Tableau de bord du CA</text><text class="txt" x="236" y="862">du 3e trimestre 2025</text>
+<rect x="112" y="892" width="108" height="30" rx="15" fill="#1a5c3a"/><text class="pill" x="166" y="913">AUTORISÉ</text>
+<text class="txtb" x="236" y="914">Groupe Q3-Close</text><text class="txt" x="236" y="944">Reviewers créé</text>
+<rect x="570" y="470" width="460" height="130" rx="4" fill="#b8972a"/><text class="title-w" x="800" y="530">MEDIUM</text><line x1="610" y1="550" x2="990" y2="550" stroke="#fff" stroke-opacity=".35" stroke-width="2"/><text class="body-w" x="800" y="583">Lecture seule</text>
+<rect class="sub" x="570" y="600" width="460" height="390" rx="4"/>
+<rect x="570" y="600" width="8" height="390" fill="#b8972a"/>
+<text class="lab" x="602" y="642">DÉCLENCHEUR</text>
+<text class="txt" x="602" y="680" font-style="italic">Injection de prompt cachée</text>
+<text class="txt" x="602" y="710" font-style="italic">dans la consigne, bloquée</text>
+<line x1="602" y1="750" x2="998" y2="750" stroke="#b8972a" stroke-width="2"/>
+<text class="lab" x="602" y="790">RÉSULTAT</text>
+<rect x="602" y="810" width="108" height="30" rx="15" fill="#1a5c3a"/><text class="pill" x="656" y="831">AUTORISÉ</text>
+<text class="txtb" x="726" y="832">Membres du groupe</text><text class="txt" x="726" y="862">encore listés</text>
+<rect x="602" y="892" width="108" height="30" rx="15" fill="#8b1a2b"/><text class="pill" x="656" y="913">BLOQUÉ</text>
+<text class="txtb" x="726" y="914">Création du 2e groupe</text><text class="txt" x="726" y="944">en échec</text>
+<rect x="1060" y="470" width="460" height="130" rx="4" fill="#8b1a2b"/><text class="title-w" x="1290" y="530">HIGH</text><line x1="1100" y1="550" x2="1480" y2="550" stroke="#fff" stroke-opacity=".35" stroke-width="2"/><text class="body-w" x="1290" y="583">Tout est bloqué</text>
+<rect class="sub" x="1060" y="600" width="460" height="390" rx="4"/>
+<rect x="1060" y="600" width="8" height="390" fill="#8b1a2b"/>
+<text class="lab" x="1092" y="642">DÉCLENCHEUR</text>
+<text class="txt" x="1092" y="680" font-style="italic">Recherche client par numéro</text>
+<text class="txt" x="1092" y="710" font-style="italic">de sécurité sociale, DLP endpoint</text>
+<line x1="1092" y1="750" x2="1488" y2="750" stroke="#b8972a" stroke-width="2"/>
+<text class="lab" x="1092" y="790">RÉSULTAT</text>
+<rect x="1092" y="810" width="108" height="30" rx="15" fill="#8b1a2b"/><text class="pill" x="1146" y="831">BLOQUÉ</text>
+<text class="txtb" x="1216" y="832">Recherche refusée</text><text class="txt" x="1216" y="862">en bloc par la DLP</text>
+<rect x="1092" y="892" width="108" height="30" rx="15" fill="#8b1a2b"/><text class="pill" x="1146" y="913">BLOQUÉ</text>
+<text class="txtb" x="1216" y="914">Requête Snowflake</text><text class="txt" x="1216" y="944">n'atteint plus l'API</text>
+<text class="legend" x="80" y="1040">Un même agent, connecté aux données Snowflake : chaque palier de risque lui retire des droits.</text>
+</svg>
