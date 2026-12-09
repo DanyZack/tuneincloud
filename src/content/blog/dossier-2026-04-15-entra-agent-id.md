@@ -290,7 +290,7 @@ Les "AI teammates" avec mailbox, OneDrive et identité indépendante restent dan
 preview jusqu'à au moins fin 2026. Les Frontier trial licenses ont été prolongées jusqu'en
 décembre 2026, ce qui positionne Ignite 2026 (novembre) comme la prochaine étape naturelle
 d'annonce sur ce sujet. Le modèle de licence pour ces agents pleinement autonomes n'est pas
-encore défini (combinaison de per-user, per-agent, et capacity-based semble probable).
+encore défini (combinaison de per-user, per-agent, et capacity-based semble probable). Entra attribue désormais aussi une identité aux [agents IA locaux comme Claude Code](/blog/2026-12-09-securiser-agents-ia-locaux/), en Preview.
 
 ### Migration des agents "classic"
 
