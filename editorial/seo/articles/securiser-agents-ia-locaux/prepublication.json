@@ -1,0 +1,409 @@
+{
+  "title": "Agents IA locaux : Agent 365 les trouve, Intune les isole",
+  "meta_description": "Agents IA locaux comme Claude Code : Agent 365 les inventorie, Intune les confine, Entra adapte l\u2019acc\u00e8s selon le risque. Statut et licence par brique.",
+  "meta_robots": null,
+  "canonical": "https://tuneincloud.fr/blog/2026-12-09-securiser-agents-ia-locaux/",
+  "h1": [
+    "Agents IA locaux : Agent 365 les trouve, Intune les isole"
+  ],
+  "h2": [
+    "Les agents IA locaux brouillent la fronti\u00e8re entre l\u2019utilisateur et l\u2019outil",
+    "L\u2019inventaire des agents locaux commence dans Defender",
+    "Microsoft Execution Containers et Agent containment Intune posent la fronti\u00e8re",
+    "L\u2019acc\u00e8s conditionnel Entra suit le risque de l\u2019agent",
+    "Claude Desktop et Snowflake, du risque Low au risque High",
+    "L\u2019enqu\u00eate Defender et la protection runtime",
+    "Statut et licence de chaque brique",
+    "Mon avis : inventorier avant de bloquer",
+    "Sources"
+  ],
+  "h3": [],
+  "heading_outline": [
+    {
+      "level": 1,
+      "text": "Agents IA locaux : Agent 365 les trouve, Intune les isole"
+    },
+    {
+      "level": 2,
+      "text": "Les agents IA locaux brouillent la fronti\u00e8re entre l\u2019utilisateur et l\u2019outil"
+    },
+    {
+      "level": 2,
+      "text": "L\u2019inventaire des agents locaux commence dans Defender"
+    },
+    {
+      "level": 2,
+      "text": "Microsoft Execution Containers et Agent containment Intune posent la fronti\u00e8re"
+    },
+    {
+      "level": 2,
+      "text": "L\u2019acc\u00e8s conditionnel Entra suit le risque de l\u2019agent"
+    },
+    {
+      "level": 2,
+      "text": "Claude Desktop et Snowflake, du risque Low au risque High"
+    },
+    {
+      "level": 2,
+      "text": "L\u2019enqu\u00eate Defender et la protection runtime"
+    },
+    {
+      "level": 2,
+      "text": "Statut et licence de chaque brique"
+    },
+    {
+      "level": 2,
+      "text": "Mon avis : inventorier avant de bloquer"
+    },
+    {
+      "level": 2,
+      "text": "Sources"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://tuneincloud.fr/tuneincloud.png",
+      "alt": "TuneInCloud logo",
+      "width": "64",
+      "height": "45",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": false
+    },
+    {
+      "src": "https://tuneincloud.fr/images/hero/securiser-agents-ia-locaux.webp",
+      "alt": "",
+      "width": "1200",
+      "height": "630",
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": false
+    },
+    {
+      "src": "https://tuneincloud.fr/images/banarticle/article-defender3.png",
+      "alt": "Banniere",
+      "width": null,
+      "height": null,
+      "loading": null,
+      "lazy_method": "none",
+      "resolved_src": null,
+      "srcset_candidates": [],
+      "decorative": false
+    }
+  ],
+  "links": {
+    "internal": [
+      {
+        "href": "https://tuneincloud.fr/",
+        "text": "TuneinCloud Expertise Microsoft \u00b7 par Daniel Pol\u00f2nio",
+        "rel": []
+      },
+      {
+        "href": "https://tuneincloud.fr/blog/category/actualites",
+        "text": "Actualit\u00e9s",
+        "rel": []
+      },
+      {
+        "href": "https://tuneincloud.fr/blog/category/actualites/breves",
+        "text": "Br\u00e8ves",
+        "rel": []
+      },
+      {
+        "href": "https://tuneincloud.fr/blog/category/actualites/articles",
+        "text": "Articles",
+        "rel": []
+      },
+      {
+        "href": "https://tuneincloud.fr/blog/category/guides",
+        "text": "Guides",
+        "rel": []
+      },
+      {
+        "href": "https://tuneincloud.fr/blog/category/guides/entra",
+        "text": "Microsoft Entra",
+        "rel": []
+      },
+      {
+        "href": "https://tuneincloud.fr/blog/category/guides/intune",
+        "text": "Microsoft Intune",
+        "rel": []
+      },
+      {
+        "href": "https://tuneincloud.fr/blog/category/guides/defender",
+        "text": "Microsoft Defender",
+        "rel": []
+      },
+      {
+        "href": "https://tuneincloud.fr/blog/category/guides/purview",
+        "text": "Microsoft Purview",
+        "rel": []
+      },
+      {
+        "href": "https://tuneincloud.fr/blog/category/guides/ia",
+        "text": "IA",
+        "rel": []
+      },
+      {
+        "href": "https://tuneincloud.fr/blog/category/guides/autre",
+        "text": "Autre",
+        "rel": []
+      },
+      {
+        "href": "https://tuneincloud.fr/blog/category/dossiers",
+        "text": "Dossiers",
+        "rel": []
+      },
+      {
+        "href": "https://tuneincloud.fr/about",
+        "text": "\u00c0 propos",
+        "rel": []
+      },
+      {
+        "href": "https://tuneincloud.fr/about/",
+        "text": "Daniel POL\u00d2NIO",
+        "rel": [
+          "author"
+        ]
+      },
+      {
+        "href": "https://tuneincloud.fr/blog/2026-10-08-intune-baseline-windows-11-26h2/",
+        "text": "baseline de s\u00e9curit\u00e9 Windows 11 26H2",
+        "rel": []
+      },
+      {
+        "href": "https://tuneincloud.fr/blog/dossier-2026-04-15-entra-agent-id/",
+        "text": "identit\u00e9 Microsoft Entra Agent ID",
+        "rel": []
+      },
+      {
+        "href": "https://tuneincloud.fr/blog/2026-04-29-article-claude-copilot-m365/",
+        "text": "Claude dans Microsoft 365 Copilot",
+        "rel": []
+      },
+      {
+        "href": "https://tuneincloud.fr/blog/2026-07-20-purview-entrainternetaccess/",
+        "text": "DLP r\u00e9seau via Entra Internet Access",
+        "rel": []
+      },
+      {
+        "href": "https://tuneincloud.fr/blog/2026-10-19-copilot-televersement-agents-avances/",
+        "text": "qui peut t\u00e9l\u00e9verser des agents dans Copilot",
+        "rel": []
+      }
+    ],
+    "external": [
+      {
+        "href": "https://www.youtube.com/watch?v=xBCxDEcCxH0",
+        "text": "Find and Secure Local Agents with Microsoft Agent 365, Microsoft Mechanics, 8 d\u00e9cembre 2026",
+        "rel": []
+      },
+      {
+        "href": "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753",
+        "text": "What\u2019s new in Microsoft Agent 365: Ignite 2026, Tech Community, 17 novembre 2026, mis \u00e0 jour le 2 d\u00e9",
+        "rel": []
+      },
+      {
+        "href": "https://techcommunity.microsoft.com/blog/IntuneCustomerSuccess/a-guide-to-governing-local-ai-agents-with-intune/4573284",
+        "text": "A guide to governing local AI agents with Intune, Intune Customer Success, 17 novembre 2026",
+        "rel": []
+      },
+      {
+        "href": "https://blogs.windows.com/windowsdeveloper/2026/10/07/microsoft-execution-containers-policy-driven-containment-for-ai-agents/",
+        "text": "Microsoft Execution Containers: Policy-driven containment for AI agents, Windows Developer Blog, 7 o",
+        "rel": []
+      },
+      {
+        "href": "https://learn.microsoft.com/en-us/defender-endpoint/local-agent-discovery-overview",
+        "text": "Local AI agent discovery with Microsoft Defender for Endpoint, Microsoft Learn",
+        "rel": []
+      },
+      {
+        "href": "https://learn.microsoft.com/en-us/defender-endpoint/discover-local-ai-agents",
+        "text": "Discover local AI agents with Microsoft Defender for Endpoint (pr\u00e9requis et licences), Microsoft Lea",
+        "rel": []
+      },
+      {
+        "href": "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix",
+        "text": "Microsoft Defender for Endpoint AI agent support matrix, Microsoft Learn",
+        "rel": []
+      },
+      {
+        "href": "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-runtime-protection-overview",
+        "text": "AI agent runtime protection with Microsoft Defender for Endpoint (Preview), Microsoft Learn",
+        "rel": []
+      }
+    ]
+  },
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "@id": "https://tuneincloud.fr/blog/2026-12-09-securiser-agents-ia-locaux/#article",
+      "headline": "Agents IA locaux : Agent 365 les trouve, Intune les isole",
+      "description": "Agents IA locaux comme Claude Code : Agent 365 les inventorie, Intune les confine, Entra adapte l\u2019acc\u00e8s selon le risque. Statut et licence par brique.",
+      "image": "https://tuneincloud.fr/images/hero/securiser-agents-ia-locaux.webp",
+      "datePublished": "2026-12-09T00:00:00.000Z",
+      "dateModified": "2026-12-09T00:00:00.000Z",
+      "inLanguage": "fr-FR",
+      "articleSection": "Actualit\u00e9s",
+      "author": {
+        "@id": "https://tuneincloud.fr/about/#daniel-polonio"
+      },
+      "publisher": {
+        "@id": "https://tuneincloud.fr/#publisher"
+      },
+      "isPartOf": {
+        "@id": "https://tuneincloud.fr/#website"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://tuneincloud.fr/blog/2026-12-09-securiser-agents-ia-locaux/"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": "https://tuneincloud.fr/blog/2026-12-09-securiser-agents-ia-locaux/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://tuneincloud.fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://tuneincloud.fr/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Actualit\u00e9s",
+          "item": "https://tuneincloud.fr/blog/category/actualites/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Agents IA locaux : Agent 365 les trouve, Intune les isole",
+          "item": "https://tuneincloud.fr/blog/2026-12-09-securiser-agents-ia-locaux/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://tuneincloud.fr/about/#daniel-polonio",
+      "name": "Daniel POL\u00d2NIO",
+      "url": "https://tuneincloud.fr/about/",
+      "jobTitle": "Architecte Expert Microsoft Modern Work et Cybers\u00e9curit\u00e9",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Clad\u00e9ys",
+        "url": "https://cladeys.fr"
+      },
+      "knowsAbout": [
+        "Microsoft Intune",
+        "Microsoft Entra ID",
+        "Microsoft Defender",
+        "Microsoft Purview",
+        "Microsoft 365",
+        "Microsoft 365 Copilot",
+        "Zero Trust"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/daniel-pol%C3%B2nio-19b081110/",
+        "https://github.com/DanyZack"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://tuneincloud.fr/#publisher",
+      "name": "TuneInCloud",
+      "url": "https://tuneincloud.fr/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://tuneincloud.fr/tuneincloud.png",
+        "width": 428,
+        "height": 303
+      },
+      "founder": {
+        "@id": "https://tuneincloud.fr/about/#daniel-polonio"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://tuneincloud.fr/#website",
+      "url": "https://tuneincloud.fr/",
+      "name": "TuneInCloud",
+      "description": "Blog d'expertise Microsoft (Intune, Entra ID, Defender, Purview, Copilot) en fran\u00e7ais, par Daniel POL\u00d2NIO.",
+      "inLanguage": "fr-FR",
+      "publisher": {
+        "@id": "https://tuneincloud.fr/#publisher"
+      }
+    }
+  ],
+  "schema_invalid": {
+    "count": 0,
+    "samples": []
+  },
+  "open_graph": {
+    "og:type": "article",
+    "og:site_name": "TuneInCloud",
+    "og:locale": "fr_FR",
+    "og:url": "https://tuneincloud.fr/blog/2026-12-09-securiser-agents-ia-locaux/",
+    "og:title": "Agents IA locaux : Agent 365 les trouve, Intune les isole",
+    "og:description": "Agents IA locaux comme Claude Code : Agent 365 les inventorie, Intune les confine, Entra adapte l\u2019acc\u00e8s selon le risque. Statut et licence par brique.",
+    "og:image": "https://tuneincloud.fr/images/hero/securiser-agents-ia-locaux.webp"
+  },
+  "twitter_card": {},
+  "word_count": 1853,
+  "hreflang": [],
+  "hidden_text": {
+    "chars": 306,
+    "by_source": {
+      "comment": 306,
+      "template": 0,
+      "noscript": 0,
+      "hidden_attr": 0,
+      "aria_hidden": 0,
+      "inline_style": 0,
+      "sr_only_class": 0
+    },
+    "collapsed_chars": 0,
+    "samples": [
+      {
+        "source": "comment",
+        "chars": 48,
+        "text": "Banni\u00e8re automatique selon cat\u00e9gorie/subcategory"
+      },
+      {
+        "source": "comment",
+        "chars": 40,
+        "text": "Image de fond si fournie, sinon fond uni"
+      },
+      {
+        "source": "comment",
+        "chars": 39,
+        "text": "Badge Br\u00e8ve avec ic\u00f4nes crayon + \u00e9clair"
+      },
+      {
+        "source": "comment",
+        "chars": 30,
+        "text": "Donn\u00e9es structur\u00e9es Schema.org"
+      },
+      {
+        "source": "comment",
+        "chars": 22,
+        "text": "Motif grille d\u00e9coratif"
+      }
+    ]
+  }
+}

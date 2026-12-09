@@ -74,6 +74,9 @@ encore assez d'articles pour un pilier propre.
 | Microsoft Perception | `src/content/draft/2026-11-23-microsoft-perception-agents-securite.md` | brouillon | Agents de sécurité | n/d | n/d |
 | Sentinel portail Defender (migration) | à créer (guide defender) | à créer | Agents de sécurité / SOC | n/d | n/d |
 | Microsoft Agent 365 | à créer (dossier ia, futur hub IA) | à créer | Gouvernance des agents | n/d | n/d |
+| agents IA locaux | `src/content/draft/2026-12-09-securiser-agents-ia-locaux.md` | brouillon | Gouvernance des agents | n/d | n/d |
+| Agent containment Intune | à créer (guide intune) | à créer | Gouvernance des agents | n/d | n/d |
+| protection runtime Defender agents IA | à créer (guide defender) | à créer | Gouvernance des agents | n/d | n/d |
 
 ## Microsoft 365 (transverse)
 
@@ -92,3 +95,4 @@ encore assez d'articles pour un pilier propre.
 | inscription ADE Intune | `old-ios-entreprise` et `old-enrollabm` | réduire la partie ADE d'`old-ios-entreprise` à un résumé avec lien (à valider) |
 | Purview DSPM (bis) | dossier DSPM publié et brouillon `src/content/draft/dossier-2026-04-26-purview-new-dspm.md` (même titre) | ne jamais publier le brouillon, l'archiver hors de `draft/` (décision de Daniel, audit du 2026-12-01) |
 | Microsoft Agent 365 | dossier Entra Agent ID (deux H3) et futur dossier Agent 365 | à la création du dossier, réduire les H3 d'Entra Agent ID à un résumé avec lien |
+| Microsoft Agent 365 / agents IA locaux | article agents IA locaux (securiser-agents-ia-locaux) et futur dossier Agent 365 | l'article ne prend jamais « Microsoft Agent 365 » comme mot-clé principal ni en tête de titre. Le dossier résume les agents locaux en un paragraphe et renvoie à l'article |
