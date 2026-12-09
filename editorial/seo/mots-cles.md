@@ -74,7 +74,7 @@ encore assez d'articles pour un pilier propre.
 | Microsoft Perception | `src/content/draft/2026-11-23-microsoft-perception-agents-securite.md` | brouillon | Agents de sécurité | n/d | n/d |
 | Sentinel portail Defender (migration) | à créer (guide defender) | à créer | Agents de sécurité / SOC | n/d | n/d |
 | Microsoft Agent 365 | à créer (dossier ia, futur hub IA) | à créer | Gouvernance des agents | n/d | n/d |
-| agents IA locaux | `src/content/draft/2026-12-09-securiser-agents-ia-locaux.md` | brouillon | Gouvernance des agents | n/d | n/d |
+| agents IA locaux | `/blog/2026-12-09-securiser-agents-ia-locaux/` | publié | Gouvernance des agents | n/d | n/d |
 | Agent containment Intune | à créer (guide intune) | à créer | Gouvernance des agents | n/d | n/d |
 | protection runtime Defender agents IA | à créer (guide defender) | à créer | Gouvernance des agents | n/d | n/d |
 
